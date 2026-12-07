@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Improve_ME | Quadro da equipe</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topo"><h1>Improve_ME</h1><p>Ambiente fictício de treinamento — Front-end</p></header>
+  <main>
+    <section aria-labelledby="tarefas-titulo">
+      <h2 id="tarefas-titulo">Tarefas da equipe</h2>
+      <p>Este quadro é local e não está sincronizado ao GitHub Projects.</p>
+      <ul id="tarefas"><li>Conhecer o projeto e a equipe</li></ul>
+    </section>
+    <section aria-labelledby="adicionar-titulo">
+      <h2 id="adicionar-titulo">Registrar tarefa (rascunho)</h2>
+      <form id="nova-tarefa">
+        <label for="titulo">Título</label>
+        <input id="titulo" name="titulo" type="text" placeholder="Ex.: revisar interface">
+        <button type="submit">Adicionar</button>
+      </form>
+      <p id="mensagem" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer><small>Protótipo didático. Não utilizar dados reais.</small></footer>
+</body>
+</html>

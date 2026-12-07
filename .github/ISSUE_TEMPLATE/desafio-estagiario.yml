@@ -1,0 +1,49 @@
+name: "Improve_ME — Chamado de treinamento"
+description: "Registrar um desafio escolhido do catálogo de 50 atividades"
+title: "[TREINO] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: "A empresa e os personagens são fictícios. Não inserir dados reais, senhas ou informações confidenciais."
+  - type: input
+    id: codigo
+    attributes:
+      label: "Código do desafio"
+      description: "Ex.: FRONT-01, BACK-04, QA-07, DEVOPS-05 ou DB-10"
+      placeholder: "DEVOPS-05"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Área"
+      options:
+        - "Front-end"
+        - "Back-end"
+        - "Testes / QA"
+        - "DevOps"
+        - "Banco de Dados"
+    validations:
+      required: true
+  - type: textarea
+    id: contexto
+    attributes:
+      label: "Demanda e hipótese inicial"
+      description: "Copie o contexto do catálogo e registre sua própria hipótese. Não coloque a solução pronta."
+    validations:
+      required: true
+  - type: textarea
+    id: evidencias
+    attributes:
+      label: "Evidências e critérios de aceite"
+      description: "Que testes ou verificações demonstrarão a conclusão?"
+    validations:
+      required: true
+  - type: checkboxes
+    id: aceite
+    attributes:
+      label: "Consentimento e segurança"
+      options:
+        - label: "Estou usando somente dados e serviços fictícios e revisarei minhas alterações antes de publicar."
+          required: true

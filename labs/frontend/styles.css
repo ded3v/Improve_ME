@@ -1,0 +1,10 @@
+:root { font-family: system-ui, Arial, sans-serif; color: #232942; background:#f4f5fa; }
+body { margin:0; }
+.topo { padding:1rem 2rem; color:white; background:#453996; }
+main { max-width: 850px; padding:1rem; margin:1rem auto; display:grid; gap:1rem; }
+section { background:white; border-radius:10px; padding:1rem; box-shadow:0 1px 4px #0002; }
+form { display:flex; flex-wrap:wrap; gap:.6rem; align-items:center; }
+input { padding:.5rem; min-width:210px; }
+button { background:#453996; color:white; border:0; padding:.6rem 1rem; cursor:pointer; }
+button:focus-visible, input:focus-visible { outline:3px solid #efae3f; outline-offset:2px; }
+footer { text-align:center; padding:1rem; }

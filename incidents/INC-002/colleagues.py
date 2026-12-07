@@ -69,7 +69,7 @@ def main():
     args = p.parse_args()
     history = []
     print("Improve_ME — INC-002 | personagens por regras (não agentes LLM)")
-    print("Mariana: Precisamos investigar a falha na API de homologação. Registrei a demanda na Issue #3.")
+    print("Mariana: Bem-vindo à Improve_ME! Como primeira tarefa acompanhada, vamos investigar juntos uma falha da API de homologação. Registrei a Issue #3; Bruno e Carol podem te orientar.")
     if args.demo:
         exchange = DEMO
     else:

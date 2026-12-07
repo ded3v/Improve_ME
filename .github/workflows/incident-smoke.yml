@@ -14,6 +14,10 @@ jobs:
           python-version: '3.11'
       - name: Testes Python da API
         run: python -m unittest discover -s incidents/INC-002/tests -v
+      - name: Simular dialogo de onboarding (respostas por regras)
+        run: python incidents/INC-002/colleagues.py --demo
+      - name: Verificar criterios tecnicos em Python
+        run: python tools/evaluate_inc002.py
       - name: Criar e iniciar o servico
         run: docker compose -f incidents/INC-002/compose.yaml up -d --build
       - name: Verificar acesso do host

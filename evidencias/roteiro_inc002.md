@@ -3,7 +3,7 @@
 **Não é transcrição de um participante humano real.**
 
 Estagiário → Mariana: Qual a prioridade?
-Mariana → Estagiário: Incidente de alta prioridade na homologação.
+Mariana → Estagiário: A equipe de QA aguarda a homologação, mas esta será sua primeira tarefa acompanhada. Bruno está disponível para orientar.
 
 Estagiário → Carol: Como reproduzir?
 Carol → Estagiário: GET /health na porta 8000 do host falha, mas a API isolada funciona.

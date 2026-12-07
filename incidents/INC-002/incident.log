@@ -1,0 +1,4 @@
+2026-12-06T18:20:10Z INFO deploy homologacao concluido: imagem improve-me-api:ci2
+2026-12-06T18:20:11Z INFO improve-me-api ready; listening on 0.0.0.0:8080
+2026-12-06T18:20:14Z WARN QA: GET http://localhost:8000/health falhou: connection refused
+2026-12-06T18:20:17Z INFO contêiner permanece ativo, sem traceback Python

@@ -1,0 +1,36 @@
+name: INC-002 - Smoke Docker Compose
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Testes Python da API
+        run: python -m unittest discover -s incidents/INC-002/tests -v
+      - name: Criar e iniciar o servico
+        run: docker compose -f incidents/INC-002/compose.yaml up -d --build
+      - name: Verificar acesso do host
+        shell: bash
+        run: |
+          for tentativa in $(seq 1 12); do
+            if curl --fail --silent http://127.0.0.1:8000/health | grep -q '"status": "ok"'; then
+              echo "PASS: API acessivel pela porta 8000"
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "FAIL: API nao acessivel pela porta 8000"
+          exit 1
+      - name: Registrar logs
+        if: always()
+        run: docker compose -f incidents/INC-002/compose.yaml logs --no-color
+      - name: Encerrar contêineres
+        if: always()
+        run: docker compose -f incidents/INC-002/compose.yaml down -v

@@ -20,7 +20,7 @@ ROLES = {
 }
 INFO = {
     "mariana": [
-        (("prioridade", "prazo", "urgente", "impacto"), "A homologação está bloqueada para o QA. Trate como prioridade alta neste exercício, e me atualize com diagnóstico antes de corrigir."),
+        (("prioridade", "prazo", "urgente", "impacto"), "A equipe de QA precisa liberar a homologação. Como você está começando, Bruno pode acompanhar sua investigação. Priorize entender o problema e me atualize antes de corrigir."),
         (("mudou", "mudança", "deploy", "implant"), "O código Python é o mesmo. O ambiente foi recriado com Docker Compose. Consulte Bruno e Carol; não altere a aplicação sem evidências."),
         (("ajuda", "equipe", "quem", "coleg"), "Bruno conhece o contêiner; Carol conhece a reprodução. Registre o que apurar na Issue."),
     ],

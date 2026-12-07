@@ -1,21 +1,26 @@
-# INC-002 — API indisponível em homologação
+# INC-002 — Primeiro plantão acompanhado: API de homologação inacessível
 
-**Solicitante:** Mariana, gestora virtual. **Papel:** estagiário. **Prioridade simulada:** alta.
+**Solicitante:** Mariana, gestora fictícia de tecnologia  
+**Papel:** estagiário recém-contratado, na primeira semana, acompanhado pela equipe  
+**Prioridade:** moderada para o estagiário; o QA precisa do ambiente liberado  
+**Ambiente:** homologação fictícia — nenhuma aplicação real ou produção é afetada.
 
-## Demanda
-O QA informa que, depois de uma implantação com Docker Compose, a API Python deixou de responder pela URL de homologação. Investigue logs, configuração e reprodução. Consulte colegas antes de alterar o código. A causa exata não é revelada nesta Issue.
+## Boas-vindas e contexto
+Você entrou há poucos dias na Improve_ME. Depois da apresentação da equipe, Mariana escolheu uma tarefa de diagnóstico que pode ser resolvida com orientação, sem pressionar um iniciante a administrar produção. O serviço Python está no ar, mas a equipe não consegue acessar `http://localhost:8000/health` após iniciar o Docker Compose.
 
-## Rotina proposta
-1. Perguntar à gestora sobre impacto, prioridade e histórico.
-2. Consultar QA sobre reprodução do problema.
-3. Consultar DevOps sênior sobre logs e contêineres.
-4. Registrar hipótese e justificativa na Issue; criar branch.
-5. Corrigir a causa com alteração mínima; apresentar testes e pull request.
-6. Pedir revisão e registrar evidências.
+## Sua demanda
+Investigue a causa do erro, **sem receber a resposta pronta**, e apresente uma mudança pequena e verificável. Você pode consultar Mariana (impacto e prioridade), Carol (QA e reprodução) e Bruno (DevOps sênior e logs). Rafael fará a revisão técnica. O registro fica na Issue #3.
+
+## Etapas sugeridas
+1. Fazer perguntas para entender o impacto e como reproduzir a falha.
+2. Ler `incident.log` e comparar `Dockerfile`, `compose.yaml` e `service.py`.
+3. Registrar hipótese na Issue e criar uma branch para uma correção mínima.
+4. Executar testes, abrir um pull request e solicitar revisão.
+5. Registrar o que aprendeu, onde precisou de ajuda e quais verificações comprovam a entrega.
 
 ## Critérios de aceite
-- HTTP 200 em http://localhost:8000/health via Docker Compose.
-- Testes Python passam e rota desconhecida permanece 404.
-- PR explica a causa e relaciona a Issue; execução do GitHub Actions aprovada.
+- `GET http://localhost:8000/health` retorna HTTP 200 com a API em Docker Compose.
+- Três testes Python aprovados; rota inexistente permanece com HTTP 404.
+- PR contém diagnóstico, alteração pequena e evidências verificáveis.
 
-**Transparência:** cenário ficcional elaborado com auxílio de ChatGPT; não há incidente de empresa real ou participação autônoma de estudante neste piloto.
+**Limite científico:** este roteiro foi criado e demonstrado com auxílio de ChatGPT. Os personagens atuais respondem por regras programadas; não houve aluno humano independente nem agentes LLM autônomos no piloto.

@@ -4,6 +4,46 @@
 
 O estagiário recebe uma demanda, consulta colegas fictícios, investiga o projeto, faz uma alteração e apresenta evidências. A demonstração usa **Python, GitHub, Docker e testes**.
 
+## Novo: cinco setores e 50 missões progressivas
+
+O protótipo agora possui **um banco de treinamento de 50 desafios (10 por área)**, do nível 1 ao 10, para que o estagiário recém-contratado possa circular, sob supervisão, por **Front-end, Back-end, Testes/QA, DevOps e Banco de Dados**. Estes são **roteiros preparados**, não atividades já realizadas ou soluções validadas uma a uma.
+
+- [Documento com as 50 perguntas ao copiloto](docs/GUIA_50_PERGUNTAS.md)
+- [Primeiro dia e rotina do estagiário](docs/PRIMEIRA_SEMANA.md)
+- [Como usar GitHub Copilot com autorização e segurança](docs/GUIA_COPILOTO.md)
+- [Plano da próxima etapa: jogo visual e integração GitHub](docs/PROXIMA_ETAPA_JOGO.md)
+- [Catálogo estruturado consumível por aplicação](training/catalog.json)
+
+### Teste agora, sem instalar bibliotecas Python extras
+
+```bash
+python -m training.cli areas
+python -m training.cli listar --area FRONT
+python -m training.cli ver FRONT-01
+python -m training.cli iniciar FRONT-01
+# Ao ser perguntado, autorize o copiloto apenas se desejar.
+# Para preparar sem IA:
+python -m training.cli iniciar DEVOPS-03 --sem-ia
+# Para executar checagens estruturais do catálogo:
+python -m unittest discover -s training/tests -v
+```
+
+O comando `iniciar` **gera um chamado local** em `training/sessoes_local/` e não publica nada no GitHub. Para abrir Issue, utilize o [formulário de treinamento](https://github.com/ded3v/Improve_ME/issues/new/choose). **Não são realizadas chamadas automáticas ao Copilot**: o estudante deve ativá-lo no próprio ambiente e autorizar a sessão. O repositório oferece `.github/copilot-instructions.md` e perfis `.github/agents/` para orientar o comportamento dos personagens.
+
+### Ambientes de prática
+
+| Área | Ponto de partida | Como experimentar |
+|---|---|---|
+| Front-end | `labs/frontend/index.html` | Abrir no navegador |
+| Back-end | `labs/backend/service.py` | `python labs/backend/service.py` |
+| QA | `labs/qa/test_training.py` | `python -m unittest discover -s labs/qa -v` |
+| DevOps | `challenges/`, `incidents/`, `.github/workflows/` | Ver os dois ciclos e suas evidências |
+| Banco de Dados | `labs/database/seed.py` | `python labs/database/seed.py` (SQLite local) |
+
+**Fase posterior:** uma interface visual, semelhante a um jogo, permitirá escolher a área, o desafio e conversar com personagens. Com autenticação e autorização específicas, poderá criar uma Issue e atualizar o GitHub Projects em paralelo. Essa **sincronização ainda não foi implementada**.
+
+---
+
 ## Dois ciclos demonstrativos
 
 | Ciclo | Demanda | Evidências |

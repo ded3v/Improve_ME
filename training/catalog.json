@@ -1,0 +1,899 @@
+{
+  "schema_version": "1.0",
+  "projeto": "Improve_ME",
+  "finalidade": "catálogo didático para estagiário recém-contratado em empresa fictícia",
+  "advertencia": "Todas as atividades são propostas de treinamento, não executadas nem validadas individualmente.",
+  "areas": [
+    {
+      "codigo": "FRONT",
+      "nome": "Front-end",
+      "quantidade": 10
+    },
+    {
+      "codigo": "BACK",
+      "nome": "Back-end",
+      "quantidade": 10
+    },
+    {
+      "codigo": "QA",
+      "nome": "Testes / QA",
+      "quantidade": 10
+    },
+    {
+      "codigo": "DEVOPS",
+      "nome": "DevOps",
+      "quantidade": 10
+    },
+    {
+      "codigo": "DB",
+      "nome": "Banco de Dados",
+      "quantidade": 10
+    }
+  ],
+  "tarefas": [
+    {
+      "id": "FRONT-01",
+      "area": "Front-end",
+      "area_codigo": "FRONT",
+      "nivel": 1,
+      "faixa": "Inicial",
+      "titulo": "Localizar elementos da página",
+      "demanda": "Reconhecer cabeçalho, conteúdo e botões no HTML existente.",
+      "pergunta_copiloto": "Sou estagiário de front-end. Como identifico a função de cada elemento da página sem alterar nada antes de entender a interface?",
+      "criterio_aceite": "Apontar três elementos e explicar suas funções; registrar inspeção no Issue.",
+      "arquivos_de_pratica": [
+        "index.html"
+      ],
+      "comando_apoio": "Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "FRONT-02",
+      "area": "Front-end",
+      "area_codigo": "FRONT",
+      "nivel": 2,
+      "faixa": "Inicial",
+      "titulo": "Melhorar semântica do HTML",
+      "demanda": "Trocar elementos genéricos por marcação semântica onde apropriado.",
+      "pergunta_copiloto": "Quais elementos HTML semânticos devo revisar nesta página e como confirmo que preservei a estrutura?",
+      "criterio_aceite": "HTML válido, navegação preservada e descrição das mudanças.",
+      "arquivos_de_pratica": [
+        "index.html"
+      ],
+      "comando_apoio": "Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "FRONT-03",
+      "area": "Front-end",
+      "area_codigo": "FRONT",
+      "nivel": 3,
+      "faixa": "Inicial",
+      "titulo": "Aplicar estilos básicos",
+      "demanda": "Melhorar legibilidade e espaçamento de cartões.",
+      "pergunta_copiloto": "Como definir estilos legíveis para os cartões sem causar mudanças inesperadas no restante da página?",
+      "criterio_aceite": "Captura antes/depois em navegador e CSS sem regras conflitantes.",
+      "arquivos_de_pratica": [
+        "styles.css"
+      ],
+      "comando_apoio": "Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "FRONT-04",
+      "area": "Front-end",
+      "area_codigo": "FRONT",
+      "nivel": 4,
+      "faixa": "Intermediário",
+      "titulo": "Adaptar para celular",
+      "demanda": "Corrigir apresentação em viewport estreito.",
+      "pergunta_copiloto": "Como investigar o comportamento responsivo e propor uma correção para telas pequenas?",
+      "criterio_aceite": "Sem rolagem horizontal em 375px e 1280px; evidências visuais.",
+      "arquivos_de_pratica": [
+        "styles.css"
+      ],
+      "comando_apoio": "Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "FRONT-05",
+      "area": "Front-end",
+      "area_codigo": "FRONT",
+      "nivel": 5,
+      "faixa": "Intermediário",
+      "titulo": "Validar um formulário",
+      "demanda": "Impedir envio de formulário com campo obrigatório vazio.",
+      "pergunta_copiloto": "Que validações devo implementar no formulário e como testar entrada inválida sem depender só do navegador?",
+      "criterio_aceite": "Erro útil para campo vazio e envio válido demonstrado.",
+      "arquivos_de_pratica": [
+        "index.html",
+        "app.js"
+      ],
+      "comando_apoio": "Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "FRONT-06",
+      "area": "Front-end",
+      "area_codigo": "FRONT",
+      "nivel": 6,
+      "faixa": "Intermediário",
+      "titulo": "Interagir com o DOM",
+      "demanda": "Atualizar a interface quando uma tarefa for criada.",
+      "pergunta_copiloto": "Como organizar um evento JavaScript para atualizar a lista de tarefas sem recarregar a página?",
+      "criterio_aceite": "Nova tarefa exibida e nenhuma duplicação ao interagir.",
+      "arquivos_de_pratica": [
+        "app.js"
+      ],
+      "comando_apoio": "Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "FRONT-07",
+      "area": "Front-end",
+      "area_codigo": "FRONT",
+      "nivel": 7,
+      "faixa": "Intermediário",
+      "titulo": "Melhorar acessibilidade",
+      "demanda": "Revisar navegação por teclado e mensagens de erro.",
+      "pergunta_copiloto": "Que barreiras de acessibilidade um estagiário deveria verificar antes de entregar este formulário?",
+      "criterio_aceite": "Campos rotulados, foco visível e caminho de teclado demonstrado.",
+      "arquivos_de_pratica": [
+        "index.html",
+        "styles.css"
+      ],
+      "comando_apoio": "Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "FRONT-08",
+      "area": "Front-end",
+      "area_codigo": "FRONT",
+      "nivel": 8,
+      "faixa": "Avançado",
+      "titulo": "Integrar dados de API",
+      "demanda": "Substituir dados fixos por resposta da API de treino.",
+      "pergunta_copiloto": "Como consumir um endpoint local e exibir seus dados com cuidado para não quebrar a interface?",
+      "criterio_aceite": "Dados exibidos após resposta simulada; erro de rede tratado.",
+      "arquivos_de_pratica": [
+        "app.js",
+        "labs/backend/service.py"
+      ],
+      "comando_apoio": "Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "FRONT-09",
+      "area": "Front-end",
+      "area_codigo": "FRONT",
+      "nivel": 9,
+      "faixa": "Avançado",
+      "titulo": "Testar estados da interface",
+      "demanda": "Representar carregamento, lista vazia e erro.",
+      "pergunta_copiloto": "Como planejar e reproduzir três estados da interface para uma revisão de QA?",
+      "criterio_aceite": "Demonstração dos três estados com roteiro verificável.",
+      "arquivos_de_pratica": [
+        "app.js"
+      ],
+      "comando_apoio": "Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "FRONT-10",
+      "area": "Front-end",
+      "area_codigo": "FRONT",
+      "nivel": 10,
+      "faixa": "Avançado",
+      "titulo": "Preparar entrega de interface",
+      "demanda": "Refatorar componentes simples e justificar trade-offs.",
+      "pergunta_copiloto": "Como modularizar o JavaScript, documentar o impacto e revisar desempenho/acessibilidade antes do PR?",
+      "criterio_aceite": "PR com justificativa, revisão funcional, teclado e evidências.",
+      "arquivos_de_pratica": [
+        "index.html",
+        "styles.css",
+        "app.js"
+      ],
+      "comando_apoio": "Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "BACK-01",
+      "area": "Back-end",
+      "area_codigo": "BACK",
+      "nivel": 1,
+      "faixa": "Inicial",
+      "titulo": "Executar serviço Python",
+      "demanda": "Iniciar a API local e reconhecer seu comportamento.",
+      "pergunta_copiloto": "Acabei de chegar ao back-end. Como iniciar a API e verificar se está funcionando antes de modificá-la?",
+      "criterio_aceite": "Resposta HTTP /health documentada e serviço encerrado sem erro.",
+      "arquivos_de_pratica": [
+        "service.py"
+      ],
+      "comando_apoio": "python labs/backend/service.py; acessar http://localhost:8765/health; executar testes da área antes/depois.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "BACK-02",
+      "area": "Back-end",
+      "area_codigo": "BACK",
+      "nivel": 2,
+      "faixa": "Inicial",
+      "titulo": "Entender o endpoint de saúde",
+      "demanda": "Explicar a rota /health e seu contrato HTTP.",
+      "pergunta_copiloto": "Quais partes do código respondem ao /health e como confirmo status e conteúdo?",
+      "criterio_aceite": "Status 200 e JSON de saúde registrados.",
+      "arquivos_de_pratica": [
+        "service.py"
+      ],
+      "comando_apoio": "python labs/backend/service.py; acessar http://localhost:8765/health; executar testes da área antes/depois.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "BACK-03",
+      "area": "Back-end",
+      "area_codigo": "BACK",
+      "nivel": 3,
+      "faixa": "Inicial",
+      "titulo": "Criar rota de leitura",
+      "demanda": "Disponibilizar lista fictícia de tarefas em GET /tasks.",
+      "pergunta_copiloto": "Como desenhar um endpoint GET simples respeitando o contrato existente e sem alterar outras rotas?",
+      "criterio_aceite": "GET /tasks retorna JSON com estrutura definida.",
+      "arquivos_de_pratica": [
+        "service.py"
+      ],
+      "comando_apoio": "python labs/backend/service.py; acessar http://localhost:8765/health; executar testes da área antes/depois.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "BACK-04",
+      "area": "Back-end",
+      "area_codigo": "BACK",
+      "nivel": 4,
+      "faixa": "Intermediário",
+      "titulo": "Tratar rota inexistente",
+      "demanda": "Responder 404 com JSON consistente.",
+      "pergunta_copiloto": "Qual é a forma correta de diagnosticar e padronizar uma resposta para recurso inexistente?",
+      "criterio_aceite": "GET /nao-existe retorna 404 e mensagem útil.",
+      "arquivos_de_pratica": [
+        "service.py"
+      ],
+      "comando_apoio": "python labs/backend/service.py; acessar http://localhost:8765/health; executar testes da área antes/depois.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "BACK-05",
+      "area": "Back-end",
+      "area_codigo": "BACK",
+      "nivel": 5,
+      "faixa": "Intermediário",
+      "titulo": "Validar entrada",
+      "demanda": "Rejeitar criação de tarefa sem título.",
+      "pergunta_copiloto": "Que entradas devo considerar inválidas e como explicar ao cliente o erro sem expor detalhes internos?",
+      "criterio_aceite": "Retorno 400 em payload inválido e caso válido preservado.",
+      "arquivos_de_pratica": [
+        "service.py"
+      ],
+      "comando_apoio": "python labs/backend/service.py; acessar http://localhost:8765/health; executar testes da área antes/depois.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "BACK-06",
+      "area": "Back-end",
+      "area_codigo": "BACK",
+      "nivel": 6,
+      "faixa": "Intermediário",
+      "titulo": "Criar recurso via POST",
+      "demanda": "Implementar cadastro temporário de tarefa para treinamento.",
+      "pergunta_copiloto": "Como estruturar um POST /tasks seguro para este protótipo e testar sem persistência real?",
+      "criterio_aceite": "POST válido retorna 201; inválido retorna erro.",
+      "arquivos_de_pratica": [
+        "service.py"
+      ],
+      "comando_apoio": "python labs/backend/service.py; acessar http://localhost:8765/health; executar testes da área antes/depois.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "BACK-07",
+      "area": "Back-end",
+      "area_codigo": "BACK",
+      "nivel": 7,
+      "faixa": "Intermediário",
+      "titulo": "Paginar resultados",
+      "demanda": "Aceitar limite e página com valores controlados.",
+      "pergunta_copiloto": "Como evitar que uma API devolva dados ilimitados e como testar casos de borda da paginação?",
+      "criterio_aceite": "Parâmetros validados; resposta limitada previsível.",
+      "arquivos_de_pratica": [
+        "service.py"
+      ],
+      "comando_apoio": "python labs/backend/service.py; acessar http://localhost:8765/health; executar testes da área antes/depois.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "BACK-08",
+      "area": "Back-end",
+      "area_codigo": "BACK",
+      "nivel": 8,
+      "faixa": "Avançado",
+      "titulo": "Registrar logs úteis",
+      "demanda": "Introduzir mensagens de diagnóstico sem dados pessoais.",
+      "pergunta_copiloto": "O que registrar em logs de requisição para investigar erros e o que não devo registrar?",
+      "criterio_aceite": "Logs de método/status, sem segredos ou payload sensível.",
+      "arquivos_de_pratica": [
+        "service.py"
+      ],
+      "comando_apoio": "python labs/backend/service.py; acessar http://localhost:8765/health; executar testes da área antes/depois.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "BACK-09",
+      "area": "Back-end",
+      "area_codigo": "BACK",
+      "nivel": 9,
+      "faixa": "Avançado",
+      "titulo": "Isolar regra de negócio",
+      "demanda": "Separar lógica do handler HTTP e criar testes.",
+      "pergunta_copiloto": "Como identificar acoplamento no servidor e fazer um refactor sem regressão?",
+      "criterio_aceite": "Funções de negócio testáveis e rotas preservadas.",
+      "arquivos_de_pratica": [
+        "service.py",
+        "labs/qa/"
+      ],
+      "comando_apoio": "python labs/backend/service.py; acessar http://localhost:8765/health; executar testes da área antes/depois.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "BACK-10",
+      "area": "Back-end",
+      "area_codigo": "BACK",
+      "nivel": 10,
+      "faixa": "Avançado",
+      "titulo": "Projetar robustez mínima",
+      "demanda": "Lidar com erro inesperado e configuração por ambiente.",
+      "pergunta_copiloto": "Quais falhas e riscos devo testar antes de colocar esta API fictícia em homologação?",
+      "criterio_aceite": "Erros padronizados, configuração documentada e testes de regressão.",
+      "arquivos_de_pratica": [
+        "service.py"
+      ],
+      "comando_apoio": "python labs/backend/service.py; acessar http://localhost:8765/health; executar testes da área antes/depois.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "QA-01",
+      "area": "Testes / QA",
+      "area_codigo": "QA",
+      "nivel": 1,
+      "faixa": "Inicial",
+      "titulo": "Rodar suíte existente",
+      "demanda": "Executar testes Python e entender a saída.",
+      "pergunta_copiloto": "Como descubro quais testes existem e como interpreto sucesso, falha e erro na suíte?",
+      "criterio_aceite": "Comando executado e resultado descrito corretamente.",
+      "arquivos_de_pratica": [
+        "test_training.py"
+      ],
+      "comando_apoio": "python -m unittest discover -s labs/qa -p 'test_*.py' -v",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "QA-02",
+      "area": "Testes / QA",
+      "area_codigo": "QA",
+      "nivel": 2,
+      "faixa": "Inicial",
+      "titulo": "Criar teste positivo",
+      "demanda": "Escrever um teste unitário simples de retorno válido.",
+      "pergunta_copiloto": "Qual comportamento principal devo testar primeiro e como escrever uma asserção clara?",
+      "criterio_aceite": "Novo teste reproduz requisito e passa.",
+      "arquivos_de_pratica": [
+        "test_training.py"
+      ],
+      "comando_apoio": "python -m unittest discover -s labs/qa -p 'test_*.py' -v",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "QA-03",
+      "area": "Testes / QA",
+      "area_codigo": "QA",
+      "nivel": 3,
+      "faixa": "Inicial",
+      "titulo": "Testar entrada inválida",
+      "demanda": "Cobrir caso de valor vazio ou ausente.",
+      "pergunta_copiloto": "Que caso inválido seria importante e como verificar que falha do modo esperado?",
+      "criterio_aceite": "Teste de rejeição executado sem quebrar os positivos.",
+      "arquivos_de_pratica": [
+        "test_training.py"
+      ],
+      "comando_apoio": "python -m unittest discover -s labs/qa -p 'test_*.py' -v",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "QA-04",
+      "area": "Testes / QA",
+      "area_codigo": "QA",
+      "nivel": 4,
+      "faixa": "Intermediário",
+      "titulo": "Definir casos de borda",
+      "demanda": "Examinar limites de tamanho, valores e listas vazias.",
+      "pergunta_copiloto": "Como levantar três casos de borda para essa função e justificar a escolha?",
+      "criterio_aceite": "Tabela de casos e pelo menos dois testes implementados.",
+      "arquivos_de_pratica": [
+        "test_training.py"
+      ],
+      "comando_apoio": "python -m unittest discover -s labs/qa -p 'test_*.py' -v",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "QA-05",
+      "area": "Testes / QA",
+      "area_codigo": "QA",
+      "nivel": 5,
+      "faixa": "Intermediário",
+      "titulo": "Preparar fixtures",
+      "demanda": "Reduzir duplicação de dados de teste.",
+      "pergunta_copiloto": "Como organizar dados de teste reutilizáveis sem criar dependência entre casos?",
+      "criterio_aceite": "SetUp/fixtures legíveis e independência dos testes.",
+      "arquivos_de_pratica": [
+        "test_training.py"
+      ],
+      "comando_apoio": "python -m unittest discover -s labs/qa -p 'test_*.py' -v",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "QA-06",
+      "area": "Testes / QA",
+      "area_codigo": "QA",
+      "nivel": 6,
+      "faixa": "Intermediário",
+      "titulo": "Isolar dependência",
+      "demanda": "Simular uma função externa com mock.",
+      "pergunta_copiloto": "Em que situação usar mock evita teste instável e como sei que não exagerei no isolamento?",
+      "criterio_aceite": "Teste com mock previsível e explicação do limite.",
+      "arquivos_de_pratica": [
+        "test_training.py"
+      ],
+      "comando_apoio": "python -m unittest discover -s labs/qa -p 'test_*.py' -v",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "QA-07",
+      "area": "Testes / QA",
+      "area_codigo": "QA",
+      "nivel": 7,
+      "faixa": "Intermediário",
+      "titulo": "Criar teste de API",
+      "demanda": "Verificar status HTTP e conteúdo JSON.",
+      "pergunta_copiloto": "Como construir um teste integrado de endpoint sem depender de produção?",
+      "criterio_aceite": "Status e payload verificados em execução local.",
+      "arquivos_de_pratica": [
+        "test_training.py",
+        "labs/backend/service.py"
+      ],
+      "comando_apoio": "python -m unittest discover -s labs/qa -p 'test_*.py' -v",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "QA-08",
+      "area": "Testes / QA",
+      "area_codigo": "QA",
+      "nivel": 8,
+      "faixa": "Avançado",
+      "titulo": "Investigar regressão",
+      "demanda": "Reproduzir um defeito antes de propor correção.",
+      "pergunta_copiloto": "Como transformar um bug relatado em teste que falha antes e passa depois da correção?",
+      "criterio_aceite": "Evidência vermelho→verde no Issue/PR.",
+      "arquivos_de_pratica": [
+        "test_training.py"
+      ],
+      "comando_apoio": "python -m unittest discover -s labs/qa -p 'test_*.py' -v",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "QA-09",
+      "area": "Testes / QA",
+      "area_codigo": "QA",
+      "nivel": 9,
+      "faixa": "Avançado",
+      "titulo": "Revisar cobertura",
+      "demanda": "Identificar caminhos sem teste, sem perseguir só porcentagem.",
+      "pergunta_copiloto": "Como combinar cobertura de código e risco funcional na priorização de novos testes?",
+      "criterio_aceite": "Relatório de lacunas e casos priorizados.",
+      "arquivos_de_pratica": [
+        "test_training.py"
+      ],
+      "comando_apoio": "python -m unittest discover -s labs/qa -p 'test_*.py' -v",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "QA-10",
+      "area": "Testes / QA",
+      "area_codigo": "QA",
+      "nivel": 10,
+      "faixa": "Avançado",
+      "titulo": "Criar estratégia de qualidade",
+      "demanda": "Organizar testes unitários, integração e critérios de PR.",
+      "pergunta_copiloto": "Como definir uma estratégia de QA para a equipe fictícia, considerando custos, automação e regressão?",
+      "criterio_aceite": "Plano com tipos de teste, riscos e comandos reproduzíveis.",
+      "arquivos_de_pratica": [
+        "test_training.py",
+        ".github/workflows/"
+      ],
+      "comando_apoio": "python -m unittest discover -s labs/qa -p 'test_*.py' -v",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "DEVOPS-01",
+      "area": "DevOps",
+      "area_codigo": "DEVOPS",
+      "nivel": 1,
+      "faixa": "Inicial",
+      "titulo": "Mapear ambiente",
+      "demanda": "Identificar repositório, README, workflows e dependências.",
+      "pergunta_copiloto": "Como reconheço a arquitetura do repositório e os pontos de execução antes de trabalhar no ambiente?",
+      "criterio_aceite": "Mapa curto dos arquivos e comandos principais.",
+      "arquivos_de_pratica": [
+        "README.md",
+        ".github/workflows/"
+      ],
+      "comando_apoio": "python -m unittest discover -s tests -v; conferir workflows e usar Docker somente se instalado.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "DEVOPS-02",
+      "area": "DevOps",
+      "area_codigo": "DEVOPS",
+      "nivel": 2,
+      "faixa": "Inicial",
+      "titulo": "Executar verificações locais",
+      "demanda": "Rodar testes e identificar código de saída.",
+      "pergunta_copiloto": "Qual é a rotina mínima de verificação antes de abrir um PR no projeto?",
+      "criterio_aceite": "Testes executados e saída documentada.",
+      "arquivos_de_pratica": [
+        "tests/",
+        "training/tests/"
+      ],
+      "comando_apoio": "python -m unittest discover -s tests -v; conferir workflows e usar Docker somente se instalado.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "DEVOPS-03",
+      "area": "DevOps",
+      "area_codigo": "DEVOPS",
+      "nivel": 3,
+      "faixa": "Inicial",
+      "titulo": "Investigar CI-001",
+      "demanda": "Explicar a falha histórica do diretório checks/tests.",
+      "pergunta_copiloto": "Como analisar o histórico da Issue CI-001 e demonstrar por que o pipeline falhava?",
+      "criterio_aceite": "Causa e evidências de falha/aprovação ligadas.",
+      "arquivos_de_pratica": [
+        "challenges/CI-001/",
+        ".github/workflows/ci.yml"
+      ],
+      "comando_apoio": "python -m unittest discover -s tests -v; conferir workflows e usar Docker somente se instalado.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "DEVOPS-04",
+      "area": "DevOps",
+      "area_codigo": "DEVOPS",
+      "nivel": 4,
+      "faixa": "Intermediário",
+      "titulo": "Examinar Dockerfile",
+      "demanda": "Entender imagem base, usuário, portas e comando de início.",
+      "pergunta_copiloto": "O que devo inspecionar num Dockerfile e quais riscos são evitados ao usar usuário não-root?",
+      "criterio_aceite": "Explicação de instruções, build e verificação de execução.",
+      "arquivos_de_pratica": [
+        "incidents/INC-002/Dockerfile"
+      ],
+      "comando_apoio": "python -m unittest discover -s tests -v; conferir workflows e usar Docker somente se instalado.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "DEVOPS-05",
+      "area": "DevOps",
+      "area_codigo": "DEVOPS",
+      "nivel": 5,
+      "faixa": "Intermediário",
+      "titulo": "Investigar INC-002",
+      "demanda": "Diagnosticar a divergência de portas sem ver a resposta pronta.",
+      "pergunta_copiloto": "Como ler logs e Docker Compose para levantar hipóteses antes de mudar a configuração?",
+      "criterio_aceite": "Hipótese, diff e resultado HTTP comprovados.",
+      "arquivos_de_pratica": [
+        "incidents/INC-002/"
+      ],
+      "comando_apoio": "python -m unittest discover -s tests -v; conferir workflows e usar Docker somente se instalado.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "DEVOPS-06",
+      "area": "DevOps",
+      "area_codigo": "DEVOPS",
+      "nivel": 6,
+      "faixa": "Intermediário",
+      "titulo": "Adicionar healthcheck",
+      "demanda": "Propor verificação de saúde do contêiner.",
+      "pergunta_copiloto": "Como escolher um healthcheck útil sem confundir aplicação ativa com aplicação funcional?",
+      "criterio_aceite": "Healthcheck reproduzível com estado saudável documentado.",
+      "arquivos_de_pratica": [
+        "incidents/INC-002/compose.yaml"
+      ],
+      "comando_apoio": "python -m unittest discover -s tests -v; conferir workflows e usar Docker somente se instalado.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "DEVOPS-07",
+      "area": "DevOps",
+      "area_codigo": "DEVOPS",
+      "nivel": 7,
+      "faixa": "Intermediário",
+      "titulo": "Gerenciar configurações",
+      "demanda": "Usar variáveis de ambiente sem publicar credenciais.",
+      "pergunta_copiloto": "Como separar configuração e código e quais dados nunca devo enviar ao GitHub?",
+      "criterio_aceite": "Exemplo fictício sem segredo real e instrução de configuração.",
+      "arquivos_de_pratica": [
+        "incidents/INC-002/compose.yaml"
+      ],
+      "comando_apoio": "python -m unittest discover -s tests -v; conferir workflows e usar Docker somente se instalado.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "DEVOPS-08",
+      "area": "DevOps",
+      "area_codigo": "DEVOPS",
+      "nivel": 8,
+      "faixa": "Avançado",
+      "titulo": "Analisar logs de execução",
+      "demanda": "Distinguir erro de rede, aplicação e imagem.",
+      "pergunta_copiloto": "Que sequência de comandos ajuda a localizar a camada de uma falha sem mudanças precipitadas?",
+      "criterio_aceite": "Linha do tempo do incidente com logs e comandos.",
+      "arquivos_de_pratica": [
+        "incidents/INC-002/incident.log"
+      ],
+      "comando_apoio": "python -m unittest discover -s tests -v; conferir workflows e usar Docker somente se instalado.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "DEVOPS-09",
+      "area": "DevOps",
+      "area_codigo": "DEVOPS",
+      "nivel": 9,
+      "faixa": "Avançado",
+      "titulo": "Aprimorar pipeline",
+      "demanda": "Acrescentar verificações independentes e permissões mínimas.",
+      "pergunta_copiloto": "Como melhorar o workflow de testes respeitando permissões mínimas e resultados rastreáveis?",
+      "criterio_aceite": "Workflow válido, CI aprovada e justificativa do impacto.",
+      "arquivos_de_pratica": [
+        ".github/workflows/"
+      ],
+      "comando_apoio": "python -m unittest discover -s tests -v; conferir workflows e usar Docker somente se instalado.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "DEVOPS-10",
+      "area": "DevOps",
+      "area_codigo": "DEVOPS",
+      "nivel": 10,
+      "faixa": "Avançado",
+      "titulo": "Planejar resposta e recuperação",
+      "demanda": "Propor monitoramento e rollback para homologação.",
+      "pergunta_copiloto": "Como organizar comunicação, diagnóstico, rollback e pós-incidente sem confundir simulação com produção real?",
+      "criterio_aceite": "Runbook testável com gatilhos, riscos e passos reversíveis.",
+      "arquivos_de_pratica": [
+        "incidents/INC-002/",
+        "docs/"
+      ],
+      "comando_apoio": "python -m unittest discover -s tests -v; conferir workflows e usar Docker somente se instalado.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "DB-01",
+      "area": "Banco de Dados",
+      "area_codigo": "DB",
+      "nivel": 1,
+      "faixa": "Inicial",
+      "titulo": "Reconhecer esquema SQLite",
+      "demanda": "Identificar tabelas, chaves e relações da base fictícia.",
+      "pergunta_copiloto": "Sou novo na equipe de dados. Como descubro as tabelas e chaves antes de escrever consultas?",
+      "criterio_aceite": "Descrição do esquema e das relações.",
+      "arquivos_de_pratica": [
+        "schema.sql"
+      ],
+      "comando_apoio": "python labs/database/seed.py; abrir banco SQLite temporário e executar consultas.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "DB-02",
+      "area": "Banco de Dados",
+      "area_codigo": "DB",
+      "nivel": 2,
+      "faixa": "Inicial",
+      "titulo": "Consultar registros",
+      "demanda": "Escrever SELECT com ordenação explícita.",
+      "pergunta_copiloto": "Como consultar as tarefas abertas sem alterar dados e garantir ordem previsível?",
+      "criterio_aceite": "Consulta SELECT correta com resultado conhecido.",
+      "arquivos_de_pratica": [
+        "queries.sql"
+      ],
+      "comando_apoio": "python labs/database/seed.py; abrir banco SQLite temporário e executar consultas.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "DB-03",
+      "area": "Banco de Dados",
+      "area_codigo": "DB",
+      "nivel": 3,
+      "faixa": "Inicial",
+      "titulo": "Filtrar dados",
+      "demanda": "Aplicar WHERE com condição composta.",
+      "pergunta_copiloto": "Como recuperar apenas tarefas de certa situação e priorizar sem perder filtros?",
+      "criterio_aceite": "SELECT com filtros e resultado justificado.",
+      "arquivos_de_pratica": [
+        "queries.sql"
+      ],
+      "comando_apoio": "python labs/database/seed.py; abrir banco SQLite temporário e executar consultas.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "DB-04",
+      "area": "Banco de Dados",
+      "area_codigo": "DB",
+      "nivel": 4,
+      "faixa": "Intermediário",
+      "titulo": "Inserir com segurança",
+      "demanda": "Usar parâmetro para inserir dados sem concatenar SQL.",
+      "pergunta_copiloto": "Como devo realizar uma inserção parametrizada em Python e demonstrar que não depende de SQL concatenado?",
+      "criterio_aceite": "INSERT parametrizado e registro consultável.",
+      "arquivos_de_pratica": [
+        "seed.py"
+      ],
+      "comando_apoio": "python labs/database/seed.py; abrir banco SQLite temporário e executar consultas.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "DB-05",
+      "area": "Banco de Dados",
+      "area_codigo": "DB",
+      "nivel": 5,
+      "faixa": "Intermediário",
+      "titulo": "Aplicar integridade",
+      "demanda": "Testar restrições NOT NULL e chave estrangeira.",
+      "pergunta_copiloto": "O que ocorre quando uma tarefa referencia um setor inexistente e como comprovo a restrição?",
+      "criterio_aceite": "Exceção esperada e nenhuma linha inválida inserida.",
+      "arquivos_de_pratica": [
+        "schema.sql",
+        "seed.py"
+      ],
+      "comando_apoio": "python labs/database/seed.py; abrir banco SQLite temporário e executar consultas.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "DB-06",
+      "area": "Banco de Dados",
+      "area_codigo": "DB",
+      "nivel": 6,
+      "faixa": "Intermediário",
+      "titulo": "Relacionar tabelas",
+      "demanda": "Criar JOIN entre equipes e tarefas.",
+      "pergunta_copiloto": "Como escolher uma junção correta para listar tarefa e nome da equipe?",
+      "criterio_aceite": "Consulta JOIN sem duplicações indevidas.",
+      "arquivos_de_pratica": [
+        "queries.sql"
+      ],
+      "comando_apoio": "python labs/database/seed.py; abrir banco SQLite temporário e executar consultas.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "DB-07",
+      "area": "Banco de Dados",
+      "area_codigo": "DB",
+      "nivel": 7,
+      "faixa": "Intermediário",
+      "titulo": "Controlar transações",
+      "demanda": "Usar commit e rollback em erro proposital.",
+      "pergunta_copiloto": "Como testar atomicidade de duas alterações sem comprometer a base original?",
+      "criterio_aceite": "Rollback comprovado e registro íntegro.",
+      "arquivos_de_pratica": [
+        "seed.py"
+      ],
+      "comando_apoio": "python labs/database/seed.py; abrir banco SQLite temporário e executar consultas.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "DB-08",
+      "area": "Banco de Dados",
+      "area_codigo": "DB",
+      "nivel": 8,
+      "faixa": "Avançado",
+      "titulo": "Evoluir esquema",
+      "demanda": "Planejar migração compatível com dados existentes.",
+      "pergunta_copiloto": "Como adicionar campo sem perder os registros e como planejar a reversão?",
+      "criterio_aceite": "Script de migração idempotente e plano de rollback.",
+      "arquivos_de_pratica": [
+        "schema.sql"
+      ],
+      "comando_apoio": "python labs/database/seed.py; abrir banco SQLite temporário e executar consultas.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "DB-09",
+      "area": "Banco de Dados",
+      "area_codigo": "DB",
+      "nivel": 9,
+      "faixa": "Avançado",
+      "titulo": "Investigar desempenho",
+      "demanda": "Comparar EXPLAIN QUERY PLAN antes/depois de índice.",
+      "pergunta_copiloto": "Que consulta merece índice e como medir o efeito sem prometer ganho por achismo?",
+      "criterio_aceite": "Planos registrados e decisão justificada.",
+      "arquivos_de_pratica": [
+        "queries.sql"
+      ],
+      "comando_apoio": "python labs/database/seed.py; abrir banco SQLite temporário e executar consultas.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    },
+    {
+      "id": "DB-10",
+      "area": "Banco de Dados",
+      "area_codigo": "DB",
+      "nivel": 10,
+      "faixa": "Avançado",
+      "titulo": "Plano de recuperação",
+      "demanda": "Criar e verificar backup e restaurar em ambiente descartável.",
+      "pergunta_copiloto": "Como documentar backup, integridade e recuperação sem usar dados reais?",
+      "criterio_aceite": "Backup SQLite restaurável e consulta de integridade aprovada.",
+      "arquivos_de_pratica": [
+        "seed.py",
+        "docs/"
+      ],
+      "comando_apoio": "python labs/database/seed.py; abrir banco SQLite temporário e executar consultas.",
+      "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
+      "estado": "proposto_nao_executado"
+    }
+  ]
+}

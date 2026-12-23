@@ -6,27 +6,27 @@ O estagiário recebe uma demanda, consulta colegas fictícios, investiga o proje
 
 ## Como jogar — início rápido (versão 4.5)
 
-**Pré-requisito:** Python 3.10 ou superior. Para jogar localmente, não é necessário instalar bibliotecas extras, Docker, Node.js ou configurar tokens.
+**Pré-requisito:** [Python 3.10 ou superior](https://www.python.org/downloads/). Não é necessário instalar bibliotecas extras, Docker ou Node.js, nem ter conta no GitHub para jogar localmente.
 
-1. Clique em **Code → Download ZIP**, ou [baixe o ZIP da versão atual](https://github.com/ded3v/Improve_ME/archive/refs/heads/main.zip).
-2. Extraia o ZIP e abra a pasta que contém `INICIAR_TESTE.bat` e `README.md`.
-3. Escolha uma das formas de iniciar:
+1. [Baixe o ZIP da versão atual](https://github.com/ded3v/Improve_ME/archive/refs/heads/main.zip) (**Code → Download ZIP**).
+2. Extraia o ZIP e abra a pasta `Improve_ME-main`, que contém `INICIAR_GAME.bat` e as pastas `game/` e `integrations/`.
+3. No Windows, dê dois cliques em **`INICIAR_GAME.bat`**. Se preferir o terminal, abra-o na raiz do projeto e execute:
 
-   - **Windows:** dê dois cliques em `INICIAR_TESTE.bat`.
-   - **Terminal (Windows, Linux ou macOS):** abra o terminal na raiz do projeto e execute:
+   ```bash
+   python integrations/server.py --abrir
+   ```
 
-     ```bash
-     python integrations/server.py --abrir
-     ```
+   No Windows, se necessário, use `py -3 integrations/server.py --abrir`. No Linux/macOS, use `python3 integrations/server.py --abrir`.
 
-     Se `python` não for reconhecido, utilize `py integrations/server.py --abrir` no Windows ou `python3 integrations/server.py --abrir` no Linux/macOS.
+4. O jogo abrirá no navegador em [http://127.0.0.1:8768/game/](http://127.0.0.1:8768/game/). Se a porta estiver ocupada, use **o endereço exibido no terminal**. Mantenha o servidor aberto enquanto joga; Ctrl+C encerra a execução.
 
-4. O navegador abrirá automaticamente no jogo. Se não abrir, acesse [http://127.0.0.1:8768/game/](http://127.0.0.1:8768/game/) ou a URL indicada no terminal se a porta padrão estiver ocupada.
-5. Mantenha o terminal aberto durante o jogo. Para encerrar, pressione Ctrl+C.
+**Para conhecer o jogo:** selecione **Demonstração offline → Iniciar demonstração rápida**. Avance pelas entregas de exemplo até montar o MECH-10.
 
-**Primeira visita:** selecione **Demonstração offline** para conhecer os cinco setores e a evolução do personagem. Para experimentar a comprovação técnica, selecione **Treinamento real** e teste **DEVOPS-03** e **DEVOPS-05**. Copilot e GitHub são opcionais e dependem de autorização; não são necessários para iniciar o jogo.
+**Para praticar:** selecione **Treinamento real → Entrar no prédio**, escolha um setor e uma missão. As missões DEVOPS-03 e DEVOPS-05 têm bancada com verificação automática e podem ser abertas diretamente. A mentoria via Copilot e a integração com GitHub são opcionais e exigem autorização.
 
-Veja também o [guia de acesso e solução de problemas](INICIAR_GAME.md).
+O jogo abre diretamente, sem questionário de pesquisa. O endereço é local: não basta clicar no link antes de iniciar o servidor, nem abrir o `index.html` diretamente.
+
+[Guia completo de inicialização e solução de problemas](INICIAR_GAME.md) · [Guia dos modos de jogo](docs/MODOS_E_GUIA_DIDATICO.md)
 
 ## Mini-game com verificação objetiva (versão 4.5)
 

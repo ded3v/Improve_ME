@@ -8,7 +8,7 @@
 
 O jogo utiliza apenas o servidor Python na própria máquina, sem bibliotecas adicionais ou solicitações a fontes externas. A interface, o catálogo e o material de orientação são parte do pacote. O modo demonstração não chama a API de delegação, não cria Issues, não abre e-mail nem chama Copilot.
 
-1. Execute python integrations/server.py na raiz e abra http://127.0.0.1:8768/game/.
+1. Inicie o jogo com `INICIAR_GAME.bat` no Windows ou execute `python integrations/server.py --abrir` na raiz. Consulte o [guia de acesso](../INICIAR_GAME.md) para outras plataformas. Se o navegador não abrir, use a URL informada no terminal.
 2. Selecione **DEMONSTRAÇÃO OFFLINE** no painel superior.
 3. Clique em **INICIAR DEMONSTRAÇÃO RÁPIDA** (segue a trilha DevOps por padrão) ou escolha uma das cinco áreas.
 4. Abra a missão; leia os três passos, expanda a preparação do laboratório e experimente a lâmpada de dicas (duas dicas).
@@ -21,12 +21,12 @@ Para capturas de tela: registre a página inicial com os dois modos, uma missão
 
 ## 2. Treinamento real mediado pelo repositório
 
-O jogo organiza a atividade; o GitHub fornece código, versão, ambiente de colaboração e evidências. Não há execução automática do laboratório pelo jogo. Em cada missão o estagiário consulta a demanda, os arquivos, o critério oficial de aceite e o roteiro específico. A lâmpada revela dicas em dois estágios; o aprendiz pode pedir orientação sem receber imediatamente as respostas de referência.
+O jogo organiza a atividade; o GitHub fornece código, versão, ambiente de colaboração e evidências. DEVOPS-03 e DEVOPS-05 têm bancada com verificação automática local; os demais laboratórios são executados pelo estudante. Em cada missão o estagiário consulta a demanda, os arquivos, o critério oficial de aceite e o roteiro específico. A lâmpada revela dicas em dois estágios; o aprendiz pode pedir orientação sem receber imediatamente as respostas de referência.
 
 - Clone o repositório https://github.com/ded3v/Improve_ME e abra-o no VS Code. Utilize seu próprio fork ou branch autorizada. O botão Preparar ambiente no VS Code explica como iniciar.
 - Aceite a missão e pratique no laboratório correspondente. Se escolher IA, autorize expressamente o Copilot e copie o prompt do mentor.
 - Execute testes/comandos, examine saídas e diff e prepare Issue/PR quando pertinente. A publicação externa exige autorização; o jogo não altera o repositório por conta própria.
-- Preencha as três perguntas de reflexão, marque as caixas e informe evidência real. O jogo registra a entrega declarada localmente.
+- Preencha a folha de entrega com sua reflexão e evidências reais. O jogo registra a entrega localmente; as duas missões verificadas exigem aprovação da bancada.
 - A devolutiva apresenta a reflexão escrita, respostas de referência e critério de aceite; outras soluções podem ser válidas. A comparação não é realizada por LLM e não equivale a correção automática. Uma revisão humana/técnica continua necessária.
 
 Os roteiros foram elaborados a partir do catálogo e dos arquivos iniciais do repositório consultados durante o desenvolvimento. Algumas rotas, validações e consultas já existem: o participante deve inspecionar, testar e justificar preservação ou melhoria, em vez de modificar código apenas para produzir um commit. Desafios avançados continuam sendo propostas de prática, não soluções executadas e aprovadas uma a uma.

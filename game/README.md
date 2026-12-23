@@ -1,10 +1,12 @@
 # Improve_ME — mini-game de estágio / Projeto MECH
 
-Acesse localmente `http://127.0.0.1:8768/game/` depois de executar na raiz:
+No Windows, execute `INICIAR_GAME.bat` na raiz do projeto. Também é possível iniciar pelo terminal, com Python 3.10 ou superior:
 
 ```bash
 python integrations/server.py --abrir
 ```
+
+O navegador abre diretamente no jogo. Se necessário, acesse [http://127.0.0.1:8768/game/](http://127.0.0.1:8768/game/) ou a URL exibida no terminal (se outra porta for usada). Mantenha o servidor aberto. Para outras plataformas e solução de problemas, consulte [Como iniciar o jogo](../INICIAR_GAME.md).
 
 A página reúne cinco setores, 50 missões (carregadas de `training/catalog.json`), personagem controlável por setas/WASD, portas clicáveis, diálogo inicial de Mariana, painel de experiência ilustrativa, aceite, encaminhamento para GitHub Issues, folhas de reflexão e progressão visual de armadura.
 

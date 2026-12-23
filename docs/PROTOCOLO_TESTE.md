@@ -18,4 +18,4 @@
 
 ## Aplicação futura — sessão local
 
-O protocolo é reservado à avaliação futura com participantes e não é necessário para experimentar o jogo. Se retomado com o orientador e os procedimentos éticos apropriados, inicie o servidor local com `INICIAR_TESTE.bat` e abra manualmente `http://127.0.0.1:8768/game/pesquisa.html` (ou use a porta local indicada no terminal). O fluxo normal do aplicativo abre apenas o jogo.
+O protocolo é reservado à avaliação futura com participantes e não é necessário para experimentar o jogo. Se retomado com o orientador e os procedimentos éticos apropriados, inicie o servidor local com `INICIAR_GAME.bat` e abra manualmente `http://127.0.0.1:8768/game/pesquisa.html` (ou use a porta local indicada no terminal). O fluxo normal do aplicativo abre apenas o jogo.

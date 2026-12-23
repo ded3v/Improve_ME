@@ -1,0 +1,27 @@
+name: Mini-game - testes e verificacao da pagina
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Testar regras do jogo
+        run: node --test tests/game.test.mjs
+      - name: Testar integracao local sem tokens
+        run: python -m unittest discover -s tests -v
+      - name: Conferir arquivos do mini-game
+        run: |
+          test -s game/index.html
+          test -s game/styles.css
+          test -s game/app.js
+          test -s training/catalog.json

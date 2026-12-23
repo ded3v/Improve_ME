@@ -24,9 +24,9 @@
 
 **Apoio:** Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.
 
-### FRONT-02 · Nível 2 (Inicial) — Melhorar semântica do HTML
+### FRONT-02 · Nível 2 (Inicial) — Revisar semântica do HTML
 
-**Situação empresarial:** Trocar elementos genéricos por marcação semântica onde apropriado.
+**Situação empresarial:** A página já usa marcação semântica. Verifique se cada escolha faz sentido e proponha uma melhoria justificada.
 
 **Pergunta que o estagiário faz ao copiloto:** “Quais elementos HTML semânticos devo revisar nesta página e como confirmo que preservei a estrutura?”
 
@@ -48,9 +48,9 @@
 
 **Apoio:** Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.
 
-### FRONT-04 · Nível 4 (Intermediário) — Adaptar para celular
+### FRONT-04 · Nível 4 (Intermediário) — Revisar layout no celular
 
-**Situação empresarial:** Corrigir apresentação em viewport estreito.
+**Situação empresarial:** A página já se adapta a telas estreitas. Comprove em 375px e 1280px e explique quais regras de CSS garantem isso.
 
 **Pergunta que o estagiário faz ao copiloto:** “Como investigar o comportamento responsivo e propor uma correção para telas pequenas?”
 
@@ -60,9 +60,9 @@
 
 **Apoio:** Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.
 
-### FRONT-05 · Nível 5 (Intermediário) — Validar um formulário
+### FRONT-05 · Nível 5 (Intermediário) — Revisar validação de formulário
 
-**Situação empresarial:** Impedir envio de formulário com campo obrigatório vazio.
+**Situação empresarial:** O formulário já rejeita título vazio. Teste os casos de borda e explique como a validação funciona.
 
 **Pergunta que o estagiário faz ao copiloto:** “Que validações devo implementar no formulário e como testar entrada inválida sem depender só do navegador?”
 
@@ -72,9 +72,9 @@
 
 **Apoio:** Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.
 
-### FRONT-06 · Nível 6 (Intermediário) — Interagir com o DOM
+### FRONT-06 · Nível 6 (Intermediário) — Revisar interação com o DOM
 
-**Situação empresarial:** Atualizar a interface quando uma tarefa for criada.
+**Situação empresarial:** A lista já é atualizada sem recarregar. Comprove que não há duplicação e explique o fluxo do evento.
 
 **Pergunta que o estagiário faz ao copiloto:** “Como organizar um evento JavaScript para atualizar a lista de tarefas sem recarregar a página?”
 
@@ -158,9 +158,9 @@
 
 **Apoio:** python labs/backend/service.py; acessar http://localhost:8765/health; executar testes da área antes/depois.
 
-### BACK-03 · Nível 3 (Inicial) — Criar rota de leitura
+### BACK-03 · Nível 3 (Inicial) — Revisar rota de leitura
 
-**Situação empresarial:** Disponibilizar lista fictícia de tarefas em GET /tasks.
+**Situação empresarial:** A rota GET /tasks já existe. Verifique seu contrato e documente a estrutura da resposta.
 
 **Pergunta que o estagiário faz ao copiloto:** “Como desenhar um endpoint GET simples respeitando o contrato existente e sem alterar outras rotas?”
 
@@ -170,9 +170,9 @@
 
 **Apoio:** python labs/backend/service.py; acessar http://localhost:8765/health; executar testes da área antes/depois.
 
-### BACK-04 · Nível 4 (Intermediário) — Tratar rota inexistente
+### BACK-04 · Nível 4 (Intermediário) — Revisar rota inexistente
 
-**Situação empresarial:** Responder 404 com JSON consistente.
+**Situação empresarial:** A API já responde 404 em JSON. Comprove o comportamento e avalie se a mensagem é útil.
 
 **Pergunta que o estagiário faz ao copiloto:** “Qual é a forma correta de diagnosticar e padronizar uma resposta para recurso inexistente?”
 
@@ -404,15 +404,15 @@
 
 ### DEVOPS-03 · Nível 3 (Inicial) — Investigar CI-001
 
-**Situação empresarial:** Explicar a falha histórica do diretório checks/tests.
+**Situação empresarial:** A automação de testes falha antes de executar qualquer teste. Descubra a causa e corrija o arquivo de treino.
 
 **Pergunta que o estagiário faz ao copiloto:** “Como analisar o histórico da Issue CI-001 e demonstrar por que o pipeline falhava?”
 
-**Onde praticar:** `challenges/CI-001/`, `.github/workflows/ci.yml`.
+**Onde praticar:** `labs/devops/CI-001/ci.yml`, na bancada do jogo.
 
-**Como saber que terminou:** Causa e evidências de falha/aprovação ligadas.
+**Como saber que terminou:** Três testes executados e aprovados, com a causa explicada.
 
-**Apoio:** python -m unittest discover -s tests -v; conferir workflows e usar Docker somente se instalado.
+**Apoio:** A edição e a verificação são feitas na bancada do jogo.
 
 ### DEVOPS-04 · Nível 4 (Intermediário) — Examinar Dockerfile
 
@@ -428,15 +428,15 @@
 
 ### DEVOPS-05 · Nível 5 (Intermediário) — Investigar INC-002
 
-**Situação empresarial:** Diagnosticar a divergência de portas sem ver a resposta pronta.
+**Situação empresarial:** A API está ativa, mas o QA não consegue acessá-la. Descubra a causa e corrija o arquivo de treino.
 
 **Pergunta que o estagiário faz ao copiloto:** “Como ler logs e Docker Compose para levantar hipóteses antes de mudar a configuração?”
 
-**Onde praticar:** `incidents/INC-002/`.
+**Onde praticar:** `labs/devops/INC-002/compose.yaml`, na bancada do jogo.
 
-**Como saber que terminou:** Hipótese, diff e resultado HTTP comprovados.
+**Como saber que terminou:** A consulta a /health responde HTTP 200, com a causa explicada.
 
-**Apoio:** python -m unittest discover -s tests -v; conferir workflows e usar Docker somente se instalado.
+**Apoio:** A edição e a verificação são feitas na bancada do jogo.
 
 ### DEVOPS-06 · Nível 6 (Intermediário) — Adicionar healthcheck
 
@@ -560,9 +560,9 @@
 
 **Apoio:** python labs/database/seed.py; abrir banco SQLite temporário e executar consultas.
 
-### DB-06 · Nível 6 (Intermediário) — Relacionar tabelas
+### DB-06 · Nível 6 (Intermediário) — Revisar junção de tabelas
 
-**Situação empresarial:** Criar JOIN entre equipes e tarefas.
+**Situação empresarial:** A consulta com JOIN já existe em queries.sql. Execute-a, explique a relação e comprove que não há duplicação.
 
 **Pergunta que o estagiário faz ao copiloto:** “Como escolher uma junção correta para listar tarefa e nome da equipe?”
 

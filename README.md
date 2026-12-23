@@ -4,14 +4,33 @@
 
 O estagiário recebe uma demanda, consulta colegas fictícios, investiga o projeto, faz uma alteração e apresenta evidências. A demonstração usa **Python, GitHub, Docker e testes**.
 
-## Novo: cinco setores e 50 missões progressivas
+## Mini-game com verificação objetiva (versão 4.5)
+
+No Windows, dê dois cliques em `INICIAR_TESTE.bat`. Em qualquer sistema:
+
+```bash
+python integrations/server.py
+# jogo:            http://127.0.0.1:8768/game/
+# sessão de teste: http://127.0.0.1:8768/game/pesquisa.html
+```
+
+- **Duas missões verificadas** (DEVOPS-03/CI-001 e DEVOPS-05/INC-002): o participante corrige o arquivo na própria tela. A peça só é liberada depois que o verificador executa a checagem e aprova.
+- **Jornada do chamado:** um mesmo problema atravessa Dados, Back-end, Front-end, QA e DevOps, em cinco missões. Cada etapa mostra o que a área recebe, confere e entrega à próxima.
+- **41 missões de prática** e **7 de revisão** de um comportamento que já existe no laboratório. Nelas, a entrega é declarada e precisa de revisão humana.
+- O modo Demonstração mostra o **passo a passo completo das 50 missões**, para iniciantes. No treino, as duas missões verificadas têm o botão "Travei", e o uso fica registrado.
+- A entrega pede uma única resposta. Texto repetido ou sem conteúdo não libera a recompensa.
+- Os registros das sessões ficam em `pratica_local/`, fora do Git. Resumo: `python tools/resumo_sessoes.py`. Protocolo: [docs/PROTOCOLO_TESTE.md](docs/PROTOCOLO_TESTE.md).
+
+No jogo, o mapeamento de portas do Docker é interpretado pelo verificador, e a API é executada de verdade em uma porta local livre. O teste com Docker real roda no GitHub Actions.
+
+## Cinco setores e 50 missões progressivas
 
 O protótipo agora possui **um banco de treinamento de 50 desafios (10 por área)**, do nível 1 ao 10, para que o estagiário recém-contratado possa circular, sob supervisão, por **Front-end, Back-end, Testes/QA, DevOps e Banco de Dados**. Estes são **roteiros preparados**, não atividades já realizadas ou soluções validadas uma a uma.
 
 - [Documento com as 50 perguntas ao copiloto](docs/GUIA_50_PERGUNTAS.md)
 - [Primeiro dia e rotina do estagiário](docs/PRIMEIRA_SEMANA.md)
 - [Como usar GitHub Copilot com autorização e segurança](docs/GUIA_COPILOTO.md)
-- [Plano da próxima etapa: jogo visual e integração GitHub](docs/PROXIMA_ETAPA_JOGO.md)
+- [Plano de integração com GitHub Projects](docs/PROXIMA_ETAPA_JOGO.md)
 - [Catálogo estruturado consumível por aplicação](training/catalog.json)
 
 ### Teste agora, sem instalar bibliotecas Python extras
@@ -39,8 +58,6 @@ O comando `iniciar` **gera um chamado local** em `training/sessoes_local/` e nã
 | QA | `labs/qa/test_training.py` | `python -m unittest discover -s labs/qa -v` |
 | DevOps | `challenges/`, `incidents/`, `.github/workflows/` | Ver os dois ciclos e suas evidências |
 | Banco de Dados | `labs/database/seed.py` | `python labs/database/seed.py` (SQLite local) |
-
-**Fase posterior:** uma interface visual, semelhante a um jogo, permitirá escolher a área, o desafio e conversar com personagens. Com autenticação e autorização específicas, poderá criar uma Issue e atualizar o GitHub Projects em paralelo. Essa **sincronização ainda não foi implementada**.
 
 ---
 
@@ -85,11 +102,11 @@ A falha inicial e sua correção aparecem no histórico do GitHub Actions: [exec
 
 ## O que já é real e o que ainda é proposta?
 
-**Já executado:** aplicação Python fictícia, cenário com falha controlada, GitHub Issues, commits, pull requests, três testes do incidente e teste HTTP em contêiner no Actions.
+**Já executado:** mini-game local com duas missões verificadas, aplicação Python fictícia, cenário com falha controlada, GitHub Issues, commits, pull requests, três testes do incidente e teste HTTP em contêiner no Actions.
 
-**Ainda não implementado:** personagens ligados a LLM em tempo real, projeto Kanban criado no GitHub Projects e avaliação com estudantes independentes. Os diálogos atuais funcionam **por regras e palavras-chave**, com respostas predefinidas.
+**Ainda não implementado:** personagens ligados a LLM em tempo real, sincronização com o GitHub Projects e avaliação de aprendizagem com amostra de estudantes. Os diálogos atuais funcionam **por regras e palavras-chave**, com respostas predefinidas.
 
-A criação do protótipo, a execução demonstrativa e os textos receberam assistência do ChatGPT. Por isso, **não se pode concluir que houve ganho de aprendizagem**. Nesta etapa, a evidência é de **viabilidade técnica**.
+A criação do protótipo, a execução demonstrativa e os textos receberam assistência do ChatGPT. A versão 4.5 também recebeu assistência do Claude. O projeto demonstra viabilidade técnica; não mede ganho de aprendizagem.
 
 ## Referências arquiteturais
 

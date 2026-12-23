@@ -46,7 +46,8 @@
       ],
       "comando_apoio": "Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "FRONT-02",
@@ -54,8 +55,8 @@
       "area_codigo": "FRONT",
       "nivel": 2,
       "faixa": "Inicial",
-      "titulo": "Melhorar semântica do HTML",
-      "demanda": "Trocar elementos genéricos por marcação semântica onde apropriado.",
+      "titulo": "Revisar semântica do HTML",
+      "demanda": "A página já usa marcação semântica. Verifique se cada escolha faz sentido e proponha uma melhoria justificada.",
       "pergunta_copiloto": "Quais elementos HTML semânticos devo revisar nesta página e como confirmo que preservei a estrutura?",
       "criterio_aceite": "HTML válido, navegação preservada e descrição das mudanças.",
       "arquivos_de_pratica": [
@@ -63,7 +64,8 @@
       ],
       "comando_apoio": "Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "revisão"
     },
     {
       "id": "FRONT-03",
@@ -80,7 +82,8 @@
       ],
       "comando_apoio": "Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "FRONT-04",
@@ -88,8 +91,8 @@
       "area_codigo": "FRONT",
       "nivel": 4,
       "faixa": "Intermediário",
-      "titulo": "Adaptar para celular",
-      "demanda": "Corrigir apresentação em viewport estreito.",
+      "titulo": "Revisar layout no celular",
+      "demanda": "A página já se adapta a telas estreitas. Comprove em 375px e 1280px e explique quais regras de CSS garantem isso.",
       "pergunta_copiloto": "Como investigar o comportamento responsivo e propor uma correção para telas pequenas?",
       "criterio_aceite": "Sem rolagem horizontal em 375px e 1280px; evidências visuais.",
       "arquivos_de_pratica": [
@@ -97,7 +100,8 @@
       ],
       "comando_apoio": "Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "revisão"
     },
     {
       "id": "FRONT-05",
@@ -105,8 +109,8 @@
       "area_codigo": "FRONT",
       "nivel": 5,
       "faixa": "Intermediário",
-      "titulo": "Validar um formulário",
-      "demanda": "Impedir envio de formulário com campo obrigatório vazio.",
+      "titulo": "Revisar validação de formulário",
+      "demanda": "O formulário já rejeita título vazio. Teste os casos de borda e explique como a validação funciona.",
       "pergunta_copiloto": "Que validações devo implementar no formulário e como testar entrada inválida sem depender só do navegador?",
       "criterio_aceite": "Erro útil para campo vazio e envio válido demonstrado.",
       "arquivos_de_pratica": [
@@ -115,7 +119,8 @@
       ],
       "comando_apoio": "Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "revisão"
     },
     {
       "id": "FRONT-06",
@@ -123,8 +128,8 @@
       "area_codigo": "FRONT",
       "nivel": 6,
       "faixa": "Intermediário",
-      "titulo": "Interagir com o DOM",
-      "demanda": "Atualizar a interface quando uma tarefa for criada.",
+      "titulo": "Revisar interação com o DOM",
+      "demanda": "A lista já é atualizada sem recarregar. Comprove que não há duplicação e explique o fluxo do evento.",
       "pergunta_copiloto": "Como organizar um evento JavaScript para atualizar a lista de tarefas sem recarregar a página?",
       "criterio_aceite": "Nova tarefa exibida e nenhuma duplicação ao interagir.",
       "arquivos_de_pratica": [
@@ -132,7 +137,8 @@
       ],
       "comando_apoio": "Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "revisão"
     },
     {
       "id": "FRONT-07",
@@ -150,7 +156,8 @@
       ],
       "comando_apoio": "Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "FRONT-08",
@@ -168,7 +175,8 @@
       ],
       "comando_apoio": "Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "FRONT-09",
@@ -185,7 +193,8 @@
       ],
       "comando_apoio": "Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "FRONT-10",
@@ -204,7 +213,8 @@
       ],
       "comando_apoio": "Abrir labs/frontend/index.html no navegador; conferir HTML, CSS e JavaScript; capturar evidência antes/depois.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "BACK-01",
@@ -221,7 +231,8 @@
       ],
       "comando_apoio": "python labs/backend/service.py; acessar http://localhost:8765/health; executar testes da área antes/depois.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "BACK-02",
@@ -238,7 +249,8 @@
       ],
       "comando_apoio": "python labs/backend/service.py; acessar http://localhost:8765/health; executar testes da área antes/depois.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "BACK-03",
@@ -246,8 +258,8 @@
       "area_codigo": "BACK",
       "nivel": 3,
       "faixa": "Inicial",
-      "titulo": "Criar rota de leitura",
-      "demanda": "Disponibilizar lista fictícia de tarefas em GET /tasks.",
+      "titulo": "Revisar rota de leitura",
+      "demanda": "A rota GET /tasks já existe. Verifique seu contrato e documente a estrutura da resposta.",
       "pergunta_copiloto": "Como desenhar um endpoint GET simples respeitando o contrato existente e sem alterar outras rotas?",
       "criterio_aceite": "GET /tasks retorna JSON com estrutura definida.",
       "arquivos_de_pratica": [
@@ -255,7 +267,8 @@
       ],
       "comando_apoio": "python labs/backend/service.py; acessar http://localhost:8765/health; executar testes da área antes/depois.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "revisão"
     },
     {
       "id": "BACK-04",
@@ -263,8 +276,8 @@
       "area_codigo": "BACK",
       "nivel": 4,
       "faixa": "Intermediário",
-      "titulo": "Tratar rota inexistente",
-      "demanda": "Responder 404 com JSON consistente.",
+      "titulo": "Revisar rota inexistente",
+      "demanda": "A API já responde 404 em JSON. Comprove o comportamento e avalie se a mensagem é útil.",
       "pergunta_copiloto": "Qual é a forma correta de diagnosticar e padronizar uma resposta para recurso inexistente?",
       "criterio_aceite": "GET /nao-existe retorna 404 e mensagem útil.",
       "arquivos_de_pratica": [
@@ -272,7 +285,8 @@
       ],
       "comando_apoio": "python labs/backend/service.py; acessar http://localhost:8765/health; executar testes da área antes/depois.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "revisão"
     },
     {
       "id": "BACK-05",
@@ -289,7 +303,8 @@
       ],
       "comando_apoio": "python labs/backend/service.py; acessar http://localhost:8765/health; executar testes da área antes/depois.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "BACK-06",
@@ -306,7 +321,8 @@
       ],
       "comando_apoio": "python labs/backend/service.py; acessar http://localhost:8765/health; executar testes da área antes/depois.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "BACK-07",
@@ -323,7 +339,8 @@
       ],
       "comando_apoio": "python labs/backend/service.py; acessar http://localhost:8765/health; executar testes da área antes/depois.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "BACK-08",
@@ -340,7 +357,8 @@
       ],
       "comando_apoio": "python labs/backend/service.py; acessar http://localhost:8765/health; executar testes da área antes/depois.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "BACK-09",
@@ -358,7 +376,8 @@
       ],
       "comando_apoio": "python labs/backend/service.py; acessar http://localhost:8765/health; executar testes da área antes/depois.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "BACK-10",
@@ -375,7 +394,8 @@
       ],
       "comando_apoio": "python labs/backend/service.py; acessar http://localhost:8765/health; executar testes da área antes/depois.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "QA-01",
@@ -392,7 +412,8 @@
       ],
       "comando_apoio": "python -m unittest discover -s labs/qa -p 'test_*.py' -v",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "QA-02",
@@ -409,7 +430,8 @@
       ],
       "comando_apoio": "python -m unittest discover -s labs/qa -p 'test_*.py' -v",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "QA-03",
@@ -426,7 +448,8 @@
       ],
       "comando_apoio": "python -m unittest discover -s labs/qa -p 'test_*.py' -v",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "QA-04",
@@ -443,7 +466,8 @@
       ],
       "comando_apoio": "python -m unittest discover -s labs/qa -p 'test_*.py' -v",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "QA-05",
@@ -460,7 +484,8 @@
       ],
       "comando_apoio": "python -m unittest discover -s labs/qa -p 'test_*.py' -v",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "QA-06",
@@ -477,7 +502,8 @@
       ],
       "comando_apoio": "python -m unittest discover -s labs/qa -p 'test_*.py' -v",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "QA-07",
@@ -495,7 +521,8 @@
       ],
       "comando_apoio": "python -m unittest discover -s labs/qa -p 'test_*.py' -v",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "QA-08",
@@ -512,7 +539,8 @@
       ],
       "comando_apoio": "python -m unittest discover -s labs/qa -p 'test_*.py' -v",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "QA-09",
@@ -529,7 +557,8 @@
       ],
       "comando_apoio": "python -m unittest discover -s labs/qa -p 'test_*.py' -v",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "QA-10",
@@ -547,7 +576,8 @@
       ],
       "comando_apoio": "python -m unittest discover -s labs/qa -p 'test_*.py' -v",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "DEVOPS-01",
@@ -565,7 +595,8 @@
       ],
       "comando_apoio": "python -m unittest discover -s tests -v; conferir workflows e usar Docker somente se instalado.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "DEVOPS-02",
@@ -583,7 +614,8 @@
       ],
       "comando_apoio": "python -m unittest discover -s tests -v; conferir workflows e usar Docker somente se instalado.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "DEVOPS-03",
@@ -592,16 +624,16 @@
       "nivel": 3,
       "faixa": "Inicial",
       "titulo": "Investigar CI-001",
-      "demanda": "Explicar a falha histórica do diretório checks/tests.",
+      "demanda": "A automação de testes falha antes de executar qualquer teste. Descubra a causa e corrija o arquivo de treino.",
       "pergunta_copiloto": "Como analisar o histórico da Issue CI-001 e demonstrar por que o pipeline falhava?",
-      "criterio_aceite": "Causa e evidências de falha/aprovação ligadas.",
+      "criterio_aceite": "Três testes executados e aprovados, com a causa explicada.",
       "arquivos_de_pratica": [
-        "challenges/CI-001/",
-        ".github/workflows/ci.yml"
+        "labs/devops/CI-001/ci.yml"
       ],
-      "comando_apoio": "python -m unittest discover -s tests -v; conferir workflows e usar Docker somente se instalado.",
+      "comando_apoio": "A edição e a verificação são feitas na bancada do jogo.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "verificada"
     },
     {
       "id": "DEVOPS-04",
@@ -618,7 +650,8 @@
       ],
       "comando_apoio": "python -m unittest discover -s tests -v; conferir workflows e usar Docker somente se instalado.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "DEVOPS-05",
@@ -627,15 +660,16 @@
       "nivel": 5,
       "faixa": "Intermediário",
       "titulo": "Investigar INC-002",
-      "demanda": "Diagnosticar a divergência de portas sem ver a resposta pronta.",
+      "demanda": "A API está ativa, mas o QA não consegue acessá-la. Descubra a causa e corrija o arquivo de treino.",
       "pergunta_copiloto": "Como ler logs e Docker Compose para levantar hipóteses antes de mudar a configuração?",
-      "criterio_aceite": "Hipótese, diff e resultado HTTP comprovados.",
+      "criterio_aceite": "A consulta a /health responde HTTP 200, com a causa explicada.",
       "arquivos_de_pratica": [
-        "incidents/INC-002/"
+        "labs/devops/INC-002/compose.yaml"
       ],
-      "comando_apoio": "python -m unittest discover -s tests -v; conferir workflows e usar Docker somente se instalado.",
+      "comando_apoio": "A edição e a verificação são feitas na bancada do jogo.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "verificada"
     },
     {
       "id": "DEVOPS-06",
@@ -652,7 +686,8 @@
       ],
       "comando_apoio": "python -m unittest discover -s tests -v; conferir workflows e usar Docker somente se instalado.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "DEVOPS-07",
@@ -669,7 +704,8 @@
       ],
       "comando_apoio": "python -m unittest discover -s tests -v; conferir workflows e usar Docker somente se instalado.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "DEVOPS-08",
@@ -686,7 +722,8 @@
       ],
       "comando_apoio": "python -m unittest discover -s tests -v; conferir workflows e usar Docker somente se instalado.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "DEVOPS-09",
@@ -703,7 +740,8 @@
       ],
       "comando_apoio": "python -m unittest discover -s tests -v; conferir workflows e usar Docker somente se instalado.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "DEVOPS-10",
@@ -721,7 +759,8 @@
       ],
       "comando_apoio": "python -m unittest discover -s tests -v; conferir workflows e usar Docker somente se instalado.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "DB-01",
@@ -738,7 +777,8 @@
       ],
       "comando_apoio": "python labs/database/seed.py; abrir banco SQLite temporário e executar consultas.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "DB-02",
@@ -755,7 +795,8 @@
       ],
       "comando_apoio": "python labs/database/seed.py; abrir banco SQLite temporário e executar consultas.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "DB-03",
@@ -772,7 +813,8 @@
       ],
       "comando_apoio": "python labs/database/seed.py; abrir banco SQLite temporário e executar consultas.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "DB-04",
@@ -789,7 +831,8 @@
       ],
       "comando_apoio": "python labs/database/seed.py; abrir banco SQLite temporário e executar consultas.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "DB-05",
@@ -807,7 +850,8 @@
       ],
       "comando_apoio": "python labs/database/seed.py; abrir banco SQLite temporário e executar consultas.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "DB-06",
@@ -815,8 +859,8 @@
       "area_codigo": "DB",
       "nivel": 6,
       "faixa": "Intermediário",
-      "titulo": "Relacionar tabelas",
-      "demanda": "Criar JOIN entre equipes e tarefas.",
+      "titulo": "Revisar junção de tabelas",
+      "demanda": "A consulta com JOIN já existe em queries.sql. Execute-a, explique a relação e comprove que não há duplicação.",
       "pergunta_copiloto": "Como escolher uma junção correta para listar tarefa e nome da equipe?",
       "criterio_aceite": "Consulta JOIN sem duplicações indevidas.",
       "arquivos_de_pratica": [
@@ -824,7 +868,8 @@
       ],
       "comando_apoio": "python labs/database/seed.py; abrir banco SQLite temporário e executar consultas.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "revisão"
     },
     {
       "id": "DB-07",
@@ -841,7 +886,8 @@
       ],
       "comando_apoio": "python labs/database/seed.py; abrir banco SQLite temporário e executar consultas.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "DB-08",
@@ -858,7 +904,8 @@
       ],
       "comando_apoio": "python labs/database/seed.py; abrir banco SQLite temporário e executar consultas.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "DB-09",
@@ -875,7 +922,8 @@
       ],
       "comando_apoio": "python labs/database/seed.py; abrir banco SQLite temporário e executar consultas.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     },
     {
       "id": "DB-10",
@@ -893,7 +941,8 @@
       ],
       "comando_apoio": "python labs/database/seed.py; abrir banco SQLite temporário e executar consultas.",
       "evidencias": "Issue ou registro local; hipótese/decisão; diff ou artefato; teste ou inspeção; comentário final de revisão.",
-      "estado": "proposto_nao_executado"
+      "estado": "proposto_nao_executado",
+      "natureza": "prática"
     }
   ]
 }

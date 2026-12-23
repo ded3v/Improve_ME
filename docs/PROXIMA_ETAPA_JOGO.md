@@ -1,6 +1,6 @@
 # Próxima etapa: Improve_ME como experiência visual em formato de jogo
 
-**Status:** proposta para a fase seguinte do evento. **Não implementada neste repositório.**
+**Status:** a interface visual foi implementada em `game/` (versão 4.5). A sincronização com GitHub Projects continua como proposta.
 
 ## Visão da experiência
 Na entrada, o participante vê uma empresa de tecnologia fictícia e escolhe uma das cinco áreas — Front-end, Back-end, Testes/QA, DevOps ou Banco de Dados. Recebe uma apresentação de boas-vindas e um quadro com 10 missões progressivas daquela área. Cada missão representa uma demanda da empresa, com contexto, personagens, critérios de aceite e possibilidade de conversar com colegas.

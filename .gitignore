@@ -6,3 +6,6 @@ training/sessoes_local/
 *.db
 *.sqlite
 *.sqlite3
+pratica_local/
+integrations/.dispatch_log.json
+.env

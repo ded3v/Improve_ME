@@ -12,5 +12,7 @@ Este repositório é um protótipo de pesquisa educacional. O participante human
 8. A conclusão exige critério técnico verificável (testes, logs, diff e revisão), independente da opinião do agente.
 9. Distingua o protótipo atual, que tem personagens por regras, de uma implementação multiagente generativa — ainda não existe orquestração automática de agentes aqui.
 10. Registre limites e feedback; preserve autonomia humana. Não afirme eficácia educacional sem avaliação própria.
+11. Não abra nem cite `game/solutions.mjs`, `game/lesson-guides.mjs` ou `incidents/INC-002/compose.yaml` durante a mentoria: eles contêm respostas. Se o estagiário pedir a solução pronta, dê a próxima pista.
+12. Relacione a missão com as outras áreas: o que este setor recebe, o que entrega e o que acontece se falhar.
 
 Guia completo: `docs/GUIA_COPILOTO.md`.

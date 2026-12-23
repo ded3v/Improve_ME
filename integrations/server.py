@@ -223,13 +223,13 @@ if __name__=='__main__':
     server=open_server();base=f'http://127.0.0.1:{server.server_address[1]}/game/'
     print('IMPROVE_ME v4.5 - deixe esta janela aberta')
     print('Jogo:           '+base)
-    print('Teste (P0, P1): '+base+'pesquisa.html')
     if REMOTE:
+        print('Pesquisa (opcional): '+base+'pesquisa.html')
         port=server.server_address[1]
         print('\nMODO REMOTO LIGADO. Porta para encaminhar no VS Code: '+str(port))
         print('Encerre esta janela assim que a pessoa terminar.\n')
     if '--abrir' in sys.argv:
         import webbrowser
-        threading.Timer(.8,webbrowser.open,[base+'pesquisa.html']).start()
+        threading.Timer(.8,webbrowser.open,[base]).start()
     try:server.serve_forever()
     except KeyboardInterrupt:print('Servidor encerrado.')

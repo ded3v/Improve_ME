@@ -6,12 +6,11 @@ O estagiário recebe uma demanda, consulta colegas fictícios, investiga o proje
 
 ## Mini-game com verificação objetiva (versão 4.5)
 
-No Windows, dê dois cliques em `INICIAR_TESTE.bat`. Em qualquer sistema:
+No Windows, dê dois cliques em `INICIAR_TESTE.bat` para abrir o jogo automaticamente. Em qualquer sistema:
 
 ```bash
-python integrations/server.py
-# jogo:            http://127.0.0.1:8768/game/
-# sessão de teste: http://127.0.0.1:8768/game/pesquisa.html
+python integrations/server.py --abrir
+# jogo: http://127.0.0.1:8768/game/
 ```
 
 - **Duas missões verificadas** (DEVOPS-03/CI-001 e DEVOPS-05/INC-002): o participante corrige o arquivo na própria tela. A peça só é liberada depois que o verificador executa a checagem e aprova.

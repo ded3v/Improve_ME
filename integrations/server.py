@@ -119,9 +119,6 @@ def delegate(payload,github_token):
     return {'message':msg,'issue_url':url,'email_sent':sent}
 
 
-REMOTE=False # ligado por --remoto: aceita a sessão de teste por um link temporário
-REMOTE_ORIGIN=re.compile(r'^https://[a-z0-9.-]+\.(devtunnels\.ms|trycloudflare\.com)$')
-
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self,*args,**kwargs):super().__init__(*args,directory=str(ROOT),**kwargs)
     # Serve apenas os recursos do jogo, mesmo se a pasta estiver dentro do clone.
@@ -169,8 +166,7 @@ class Handler(SimpleHTTPRequestHandler):
         if self.path not in ('/api/delegations','/api/practice','/api/session'):return self.reply(404,{'message':'Rota não encontrada'})
         origin=self.headers.get('Origin','')
         port=self.server.server_address[1]
-        if REMOTE and self.path=='/api/delegations':return self.reply(403,{'message':'Desativado na sessão remota'})
-        if origin and origin not in (f'http://127.0.0.1:{port}',f'http://localhost:{port}') and not (REMOTE and REMOTE_ORIGIN.fullmatch(origin)):
+        if origin and origin not in (f'http://127.0.0.1:{port}',f'http://localhost:{port}'):
             return self.reply(403,{'message':'Origem não autorizada'})
         if self.path!='/api/delegations':return self.local_record()
         expected=os.environ.get('IMPROVE_DEMO_KEY','')
@@ -219,15 +215,9 @@ def open_server():
     raise SystemExit('Nenhuma porta livre. Feche as outras janelas do jogo e tente de novo.')
 
 if __name__=='__main__':
-    REMOTE='--remoto' in sys.argv
     server=open_server();base=f'http://127.0.0.1:{server.server_address[1]}/game/'
     print('IMPROVE_ME v4.5 - deixe esta janela aberta')
     print('Jogo:           '+base)
-    if REMOTE:
-        print('Pesquisa (opcional): '+base+'pesquisa.html')
-        port=server.server_address[1]
-        print('\nMODO REMOTO LIGADO. Porta para encaminhar no VS Code: '+str(port))
-        print('Encerre esta janela assim que a pessoa terminar.\n')
     if '--abrir' in sys.argv:
         import webbrowser
         threading.Timer(.8,webbrowser.open,[base]).start()

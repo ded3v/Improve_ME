@@ -91,7 +91,7 @@ class PracticeTests(unittest.TestCase):
         finally:
             web.shutdown(); web.server_close()
 
-    def test_remote_origin_only_with_remote_mode(self):
+    def test_external_origins_are_rejected(self):
         class Quiet(server.Handler):
             def log_message(self, *args): pass
         web = server.ThreadingHTTPServer(('127.0.0.1', 0), Quiet)
@@ -109,12 +109,10 @@ class PracticeTests(unittest.TestCase):
         tunnel = 'https://abc-8768.brs.devtunnels.ms'
         try:
             self.assertEqual(post('/api/session', tunnel), 403)
-            server.REMOTE = True
-            self.assertEqual(post('/api/session', tunnel), 200)
+            self.assertEqual(post('/api/session', 'https://demo.trycloudflare.com'), 403)
             self.assertEqual(post('/api/session', 'https://devtunnels.ms.exemplo.org'), 403)
             self.assertEqual(post('/api/delegations', tunnel), 403)
         finally:
-            server.REMOTE = False
             web.shutdown(); web.server_close()
 
 

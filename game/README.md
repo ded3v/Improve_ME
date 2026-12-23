@@ -3,7 +3,7 @@
 Acesse localmente `http://127.0.0.1:8768/game/` depois de executar na raiz:
 
 ```bash
-python integrations/server.py
+python integrations/server.py --abrir
 ```
 
 A página reúne cinco setores, 50 missões (carregadas de `training/catalog.json`), personagem controlável por setas/WASD, portas clicáveis, diálogo inicial de Mariana, painel de experiência ilustrativa, aceite, encaminhamento para GitHub Issues, folhas de reflexão e progressão visual de armadura.
@@ -20,11 +20,11 @@ A página reúne cinco setores, 50 missões (carregadas de `training/catalog.jso
 
 **Nunca configure token em código frontend ou GitHub Pages.** Para tornar o backend público posteriormente, substitua a chave de demonstração local por autenticação OAuth/GitHub App, proteção CSRF, rate limiting, armazenamento cifrado e auditoria. O backend presente é um **modo de demonstração local**, não serviço pronto para acesso público.
 
-## Modos de uso (v4)
+## Modos de uso (v4.5)
 
 - **Demonstração offline:** exemplos preenchidos, progressão rápida, nenhum laboratório executado e nenhum envio ao GitHub/e-mail/Copilot. Histórico próprio.
 - **Treinamento real:** roteiro específico para cada desafio, duas dicas progressivas, prática no repositório, autorização do Copilot e preenchimento de reflexão/evidências pelo usuário. Histórico próprio, preservando as entregas da v2.
-- A devolutiva apresenta referências e critérios de aceite, não correção automática. A biblioteca libera referências após a entrega no modo correspondente. Ao concluir 50 missões, o caderno de estudo pode ser exportado.
+- A devolutiva apresenta referências e critérios de aceite. A verificação automática está disponível nas duas missões DEVOPS-03 e DEVOPS-05; as demais requerem revisão humana. A biblioteca libera referências após a entrega no modo correspondente. Ao concluir 50 missões, o caderno de estudo pode ser exportado.
 
 ## Entrega reflexiva e armadura
 

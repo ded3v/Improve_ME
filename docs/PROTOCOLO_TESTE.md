@@ -16,6 +16,6 @@
 
 **Resumo:** `python tools/resumo_sessoes.py`
 
-## Sessão remota
+## Aplicação futura — sessão local
 
-Abra `INICIAR_TESTE_REMOTO.bat`, encaminhe a porta indicada pelo VS Code com visibilidade pública e envie o link terminado em `/game/pesquisa.html?sessao=P1`. Os dados continuam sendo gravados no computador do pesquisador. Encerre o encaminhamento e a janela ao final, e registre que a sessão foi remota.
+O protocolo é reservado à avaliação futura com participantes e não é necessário para experimentar o jogo. Se retomado com o orientador e os procedimentos éticos apropriados, inicie o servidor local com `INICIAR_TESTE.bat` e abra manualmente `http://127.0.0.1:8768/game/pesquisa.html` (ou use a porta local indicada no terminal). O fluxo normal do aplicativo abre apenas o jogo.

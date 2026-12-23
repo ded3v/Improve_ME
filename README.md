@@ -4,14 +4,31 @@
 
 O estagiário recebe uma demanda, consulta colegas fictícios, investiga o projeto, faz uma alteração e apresenta evidências. A demonstração usa **Python, GitHub, Docker e testes**.
 
+## Como jogar — início rápido (versão 4.5)
+
+**Pré-requisito:** Python 3.10 ou superior. Para jogar localmente, não é necessário instalar bibliotecas extras, Docker, Node.js ou configurar tokens.
+
+1. Clique em **Code → Download ZIP**, ou [baixe o ZIP da versão atual](https://github.com/ded3v/Improve_ME/archive/refs/heads/main.zip).
+2. Extraia o ZIP e abra a pasta que contém `INICIAR_TESTE.bat` e `README.md`.
+3. Escolha uma das formas de iniciar:
+
+   - **Windows:** dê dois cliques em `INICIAR_TESTE.bat`.
+   - **Terminal (Windows, Linux ou macOS):** abra o terminal na raiz do projeto e execute:
+
+     ```bash
+     python integrations/server.py --abrir
+     ```
+
+     Se `python` não for reconhecido, utilize `py integrations/server.py --abrir` no Windows ou `python3 integrations/server.py --abrir` no Linux/macOS.
+
+4. O navegador abrirá automaticamente no jogo. Se não abrir, acesse [http://127.0.0.1:8768/game/](http://127.0.0.1:8768/game/) ou a URL indicada no terminal se a porta padrão estiver ocupada.
+5. Mantenha o terminal aberto durante o jogo. Para encerrar, pressione Ctrl+C.
+
+**Primeira visita:** selecione **Demonstração offline** para conhecer os cinco setores e a evolução do personagem. Para experimentar a comprovação técnica, selecione **Treinamento real** e teste **DEVOPS-03** e **DEVOPS-05**. Copilot e GitHub são opcionais e dependem de autorização; não são necessários para iniciar o jogo.
+
+Veja também o [guia de acesso e solução de problemas](INICIAR_GAME.md).
+
 ## Mini-game com verificação objetiva (versão 4.5)
-
-No Windows, dê dois cliques em `INICIAR_TESTE.bat` para abrir o jogo automaticamente. Em qualquer sistema:
-
-```bash
-python integrations/server.py --abrir
-# jogo: http://127.0.0.1:8768/game/
-```
 
 - **Duas missões verificadas** (DEVOPS-03/CI-001 e DEVOPS-05/INC-002): o participante corrige o arquivo na própria tela. A peça só é liberada depois que o verificador executa a checagem e aprova.
 - **Jornada do chamado:** um mesmo problema atravessa Dados, Back-end, Front-end, QA e DevOps, em cinco missões. Cada etapa mostra o que a área recebe, confere e entrega à próxima.
